@@ -1,0 +1,9 @@
+/vendor
+/.env
+/public/build
+/public/brand
+/public/css
+/public/js
+/public/fonts
+/public/storage
+/public/favicon.ico

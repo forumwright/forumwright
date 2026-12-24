@@ -1,0 +1,30 @@
+#!/usr/bin/env php
+<?php
+
+use Illuminate\Foundation\Application;
+use Symfony\Component\Console\Input\ArgvInput;
+
+// Too old for Forumwright? Say so, before anything newer is read. This file has to stay readable for old PHP.
+if (PHP_VERSION_ID < 80300) {
+    fwrite(STDERR, 'Forumwright needs PHP 8.3 or newer, and this command ran on PHP '.PHP_VERSION.'. In a scheduled task (cron), use the full path of a newer PHP; your host can tell you which.'.PHP_EOL);
+    exit(1);
+}
+
+// On a site from Composer: it asks before each package it changes. Only the first time, while every file is still whole, can
+// Forumwright start. (An hour: a mark older than that is from an update that was cut off.)
+if (isset($argv[1]) && $argv[1] === 'forumwright:before-update' && (time() - (int) @filemtime(__DIR__.'/storage/framework/forumwright-updating') < 3600 || ! is_file(__DIR__.'/vendor/autoload.php'))) {
+    exit(0);
+}
+
+define('LARAVEL_START', microtime(true));
+
+// Register the Composer autoloader...
+require __DIR__.'/vendor/autoload.php';
+
+// Bootstrap Laravel and handle the command...
+/** @var Application $app */
+$app = require_once __DIR__.'/bootstrap/app.php';
+
+$status = $app->handleCommand(new ArgvInput);
+
+exit($status);

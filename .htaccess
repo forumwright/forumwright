@@ -1,0 +1,12 @@
+# Forumwright: for hosts where the site's folder is this one, not public/.
+# Everything is served from public/; settings, code and data are never reachable.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(\.env|\.git|storage|vendor|packages|bootstrap|config|database|routes|resources|extensions|app)(/|$) - [F,L,NC]
+    RewriteRule ^(composer\.(json|lock)|artisan|package(-lock)?\.json)$ - [F,L,NC]
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
