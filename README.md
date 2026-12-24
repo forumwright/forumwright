@@ -124,7 +124,7 @@ erase their account themselves.
 
 ### The open social web
 
-Your groups, your members and the community itself have an address that people on Mastodon and the rest of the fediverse can follow. What
+Your groups, your members and the community itself have an address that people on Mastodon can follow. What
 they answer comes back to your site and is marked as from there. Discussions can go to Bluesky too. Members can
 leave themselves out at any time.
 
@@ -140,6 +140,14 @@ leave themselves out at any time.
 The same site, made for a thumb. Members can put it on their home screen, and it opens like an app.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forumwright/forumwright/main/.github/pictures/phones-dark.webp"><img src="https://raw.githubusercontent.com/forumwright/forumwright/main/.github/pictures/phones.webp" alt="Five phones: the home page, a group, a lesson, an article and a group chat" width="100%"></picture></p>
+
+### A home page of your own
+
+There's a finished one waiting. Click a sentence to change it, swap the pictures, move the parts up or down, and publish when you like it.
+Some parts are alive: new discussions, who's here, your groups. Visitors see your page, members go straight to the discussions. Pro adds as
+many pages as you like, each with a look of its own.
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forumwright/forumwright/main/.github/pictures/page-builder-dark.webp"><img src="https://raw.githubusercontent.com/forumwright/forumwright/main/.github/pictures/page-builder.webp" alt="Building the home page: its parts on the left, the page itself in the middle with the welcome selected, and its heading, buttons and pictures on the right" width="100%"></picture></p>
 
 ### Your look
 
@@ -289,7 +297,8 @@ There are more than 150 guides, for the people who run a site and for their memb
 ## Write an extension
 
 An extension is a Composer package. Owners find it in their admin, and it's tried out for them alone before anybody else sees it: if the
-site stops answering, everything is put back.
+site stops answering, everything is put back. The first one is out: [Badges](https://github.com/forumwright/badges), small thank-yous
+people earn or are given.
 
 <table>
 <tr>
@@ -315,9 +324,9 @@ changed in each version is in its [CHANGELOG.md](https://github.com/forumwright/
 ## Free and Pro
 
 Everything in this README is free. [Forumwright Pro](https://forumwright.com) adds what a business needs on top: charging for groups and
-courses, certificates, push notifications, Discord and Telegram, a search engine of your own, and every color and font. Founding
-pre-orders and the free waitlist are on [forumwright.com](https://forumwright.com/#preorder). Pro comes with the zip file and the Docker
-image, not with Composer yet.
+courses, certificates, any page you like in the page builder, highlights and notes for readers, push notifications, Discord and Telegram,
+a search engine of your own, and every color and font. Founding pre-orders open soon, and the free waitlist is on
+[forumwright.com](https://forumwright.com/#join). Pro comes with the zip file and the Docker image, not with Composer yet.
 
 ## Bugs, ideas, and help
 
