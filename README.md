@@ -9,7 +9,7 @@
 Forumwright brings discussions, groups, courses, a knowledge base and private messages together in one place that you run yourself.
 People can follow it from Mastodon and answer from there. It runs on ordinary web hosting, and everything in this README is free.
 
-**Forumwright is in alpha.** Our own community runs on it every day, and things still change between versions.
+**Forumwright is in beta.** Our own community runs on it every day, and things still change between versions.
 
 **[A look around](#a-look-around)** · [What you need](#what-you-need) · [Install](#install) · [Update](#update) · [Documentation](#documentation) ·
 [Extensions](#write-an-extension) · [Free and Pro](#free-and-pro) · [Help](#bugs-ideas-and-help)
@@ -202,7 +202,7 @@ You need [Composer](https://getcomposer.org) 2 and an empty database.
 1. Run this where your site should be, as the user your website runs as:
 
    ```bash
-   composer create-project forumwright/forumwright my-site --stability=alpha
+   composer create-project forumwright/forumwright my-site --stability=beta
    ```
 
 2. Point your web server at **`my-site/public`, never at `my-site` itself**: visitors could then open the file with your database

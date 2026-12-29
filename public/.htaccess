@@ -23,3 +23,10 @@
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteRule ^ index.php [L]
 </IfModule>
+
+# Files the server sends by itself: browsers take them for what they say they are. Pages get theirs from Forumwright.
+<IfModule mod_headers.c>
+    <FilesMatch "\.(?!php$)[a-z0-9]+$">
+        Header set X-Content-Type-Options nosniff
+    </FilesMatch>
+</IfModule>
