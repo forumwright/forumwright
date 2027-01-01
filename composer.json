@@ -51,13 +51,16 @@
         },
         "audit": {
             "ignore": {
-                "PKSA-fzw3-cjhk-3239": "About reading spreadsheets people upload. Forumwright never does: this library only comes along with its admin, and has no fixed 4.x yet."
+                "openspout/openspout": "Comes with the admin panel. Forumwright itself never opens a spreadsheet with it. A notice about it is shown by composer audit and doesn't stop an installation."
             }
         },
         "policy": {
             "advisories": {
-                "ignore-id": {
-                    "PKSA-fzw3-cjhk-3239": "About reading spreadsheets people upload. Forumwright never does: this library only comes along with its admin, and has no fixed 4.x yet."
+                "ignore": {
+                    "openspout/openspout": {
+                        "on-audit": false,
+                        "reason": "Comes with the admin panel. Forumwright itself never opens a spreadsheet with it. A notice about it is shown by composer audit and doesn't stop an installation."
+                    }
                 }
             }
         }

@@ -272,6 +272,9 @@ The database is backed up first. Then visitors see "back in a moment" while the 
   Composer still stops at every other notice. (You can't update Composer, and it's version 2.9? There the name is `audit.ignore`
   instead of `policy.advisories.ignore-id`.)
 
+  One library is let past from the start: `openspout/openspout`, for spreadsheets. It comes with the admin panel, and Forumwright
+  never opens a spreadsheet with it.
+
 ## What's yours
 
 `.env`, `config`, `routes`, `app`, `extensions` and `storage` are yours: updates never change them. Everything in `vendor` and
